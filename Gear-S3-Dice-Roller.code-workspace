@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "DiceRoller",
+			"path": "DiceRoller"
+		}
+	],
+	"settings": {
+		"tizen.v2.working.project": "C:\\Users\\Duarte\\vscode\\Gear-S3-Dice-Roller\\DiceRoller"
+	}
+}

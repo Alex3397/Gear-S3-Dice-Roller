@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>RPG Dice Roller</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+    <div id="app-container">
+        <!-- SVG replicando o visual da imagem -->
+        <svg id="dice-svg" viewBox="0 0 240 260" width="230" height="250">
+            <defs>
+                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="4" result="blur" />
+                    <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+            </defs>
+
+            <!-- Losango principal (Verde-água com brilho sutil) -->
+            <polygon points="120,15 225,120 120,225 15,120" 
+                     fill="#A8F5E5" 
+                     stroke="#78C2B4" 
+                     stroke-width="3" 
+                     filter="url(#glow)" />
+
+            <!-- Linha interna ornamental -->
+            <polygon points="120,28 212,120 120,212 28,120" 
+                     fill="none" 
+                     stroke="#5C9E92" 
+                     stroke-width="1.5" />
+
+            <!-- Detalhes nos cantos internos -->
+            <polygon points="120,28 128,36 120,44 112,36" fill="none" stroke="#5C9E92" stroke-width="1.5"/>
+            <polygon points="120,196 128,204 120,212 112,204" fill="none" stroke="#5C9E92" stroke-width="1.5"/>
+            <polygon points="28,120 36,112 44,120 36,128" fill="none" stroke="#5C9E92" stroke-width="1.5"/>
+            <polygon points="196,120 204,112 212,120 204,128" fill="none" stroke="#5C9E92" stroke-width="1.5"/>
+
+            <!-- Valor do Dado -->
+            <text id="dice-value" x="120" y="136" 
+                  font-family="Georgia, serif" 
+                  font-size="54" 
+                  font-weight="bold" 
+                  fill="#141E1C" 
+                  text-anchor="middle">6</text>
+
+            <!-- Placa inferior Bordô com borda dourada -->
+            <rect x="82" y="198" width="76" height="38" rx="8" ry="8" 
+                  fill="#590A14" 
+                  stroke="#E5C07B" 
+                  stroke-width="3" />
+
+            <!-- Tipo de Dado (Ex: d6, d20) -->
+            <text id="dice-type" x="120" y="224" 
+                  font-family="Arial, sans-serif" 
+                  font-size="22" 
+                  font-weight="bold" 
+                  fill="#FFFFFF" 
+                  text-anchor="middle">d6</text>
+        </svg>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://alex3397.github.io/rpg/menu-ficha.html" version="1.0.0" viewmodes="maximized">
+   <name>DiceRoller</name>
+   <icon src="icon.png"/>
+   <content src="index.html"/>
+   <feature name="http://tizen.org/feature/screen.size.all"/>
+   <tizen:application id="peTkIdD4OO.DiceRoller" package="peTkIdD4OO" required_version="2.3.2"/>
+   <tizen:profile name="wearable"/>
+</widget>

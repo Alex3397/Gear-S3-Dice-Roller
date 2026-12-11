@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://w3.org" xmlns:tizen="http://tizen.org" id="https://alex3397.github.io/rpg/menu-ficha.html" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="rpgdice001.RPGDiceGearS3" package="rpgdice001" required_version="4.0"/>
+    <content src="index.html"/>
+    <feature name="http://tizen.org"/>
+    <icon src="icon.png"/>
+    <name>RPG Dice</name>
+    <tizen:privilege name="http://tizen.org"/>
+    <tizen:profile name="wearable"/>
+    <tizen:setting hwkey-event="enable"/>
+</widget>

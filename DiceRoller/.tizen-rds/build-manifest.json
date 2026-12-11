@@ -1,0 +1,63 @@
+{
+  "projectDir": "c:\\Users\\Duarte\\vscode\\Gear-S3-Dice-Roller\\DiceRoller",
+  "timestamp": "2026-12-10T22:49:19.427Z",
+  "hashAlgorithm": "xxh3-128",
+  "input": {
+    "css/style.css": {
+      "hash": "3a3e3a3cacd279ee8d61773af2e83d8a"
+    },
+    "index.html": {
+      "hash": "096f79d9caaba6cfaf36389173cb34e1"
+    },
+    "js/main.js": {
+      "hash": "734b1191c2d82e915b8152ab04704b87"
+    },
+    "config.xml": {
+      "hash": "b73eab4d0dde9709293b249ec52b52d3"
+    },
+    "icon.png": {
+      "hash": "42f39111196302a7687a7cf133297739"
+    },
+    ".buildResult/config.xml": {
+      "hash": "b73eab4d0dde9709293b249ec52b52d3"
+    },
+    ".buildResult/css/style.css": {
+      "hash": "3a3e3a3cacd279ee8d61773af2e83d8a"
+    },
+    ".buildResult/icon.png": {
+      "hash": "42f39111196302a7687a7cf133297739"
+    },
+    ".buildResult/images/tizen_32.png": {
+      "hash": "58e5dcb3efbb5317d0a59fe8d10d4e5d"
+    },
+    ".buildResult/index.html": {
+      "hash": "096f79d9caaba6cfaf36389173cb34e1"
+    },
+    ".buildResult/js/main.js": {
+      "hash": "734b1191c2d82e915b8152ab04704b87"
+    }
+  },
+  "output": {
+    "Debug/projects/DiceRoller/config.xml": {
+      "hash": "b73eab4d0dde9709293b249ec52b52d3"
+    },
+    "Debug/projects/DiceRoller/.vscode/settings.json": {
+      "hash": "9163709f834608875327914d45574f76"
+    },
+    "Debug/projects/DiceRoller/css/style.css": {
+      "hash": "3a3e3a3cacd279ee8d61773af2e83d8a"
+    },
+    "Debug/projects/DiceRoller/icon.png": {
+      "hash": "42f39111196302a7687a7cf133297739"
+    },
+    "Debug/projects/DiceRoller/images/tizen_32.png": {
+      "hash": "58e5dcb3efbb5317d0a59fe8d10d4e5d"
+    },
+    "Debug/projects/DiceRoller/index.html": {
+      "hash": "096f79d9caaba6cfaf36389173cb34e1"
+    },
+    "Debug/projects/DiceRoller/js/main.js": {
+      "hash": "734b1191c2d82e915b8152ab04704b87"
+    }
+  }
+}

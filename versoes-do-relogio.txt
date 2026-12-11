@@ -1,0 +1,5 @@
+Versão de softawre: R760XXU2FVG1 SM-R760NDAAUPO
+Versão Knox: 2.3.1
+Versão Tizen: 4.0.0.7
+SE for Tizen: 2.0.0
+TIMA: 3.0.0
